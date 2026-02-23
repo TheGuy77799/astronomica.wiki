@@ -1,0 +1,1 @@
+Help... I've been looping in circles with this thing called "Friend1" or something like that... he keeps telling me useless info! I'm looking for a way out, what's that in the distance... no, no, no, no... THIS CONTENT IS REDACTED. ANY ATTEMPTS TO UNREDACT OR BYPASS RESTRICTIONS WILL RESULT IN ABSOLUTE PUNISHMENT
